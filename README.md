@@ -23,7 +23,44 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+🏥 Medical Clinic Management API
+
+This project is a complete backend system for a medical clinic, built with NestJS, MongoDB, and Cloudinary.
+It handles authentication, appointments, prescriptions, medical visits, and secure file uploads.
+
+🚀 Features
+
+🔐 Authentication & Authorization (Register, Login, Email Confirmation, Forget/Reset Password, JWT Guard, Token Management)
+
+👩‍⚕️ Doctors & Patients Management
+
+📅 Appointments (create, update, delete, patient-specific restrictions)
+
+📝 Medical Visits & Prescriptions
+
+📂 Medical Files Upload (Multer + Cloudinary)
+
+🛡 Role-based Access Control (RBAC)
+
+✅ Validation with Joi Pipes
+
+🧾 Swagger API Documentation
+
+🐳 Docker & Docker Compose ready
+
+🛠 Tech Stack
+
+Backend: NestJS
+
+Database: MongoDB (Mongoose)
+
+Storage: Cloudinary (for medical files)
+
+Validation: Joi
+
+Docs: Swagger
+
+Deployment: Docker
 
 ## Project setup
 
