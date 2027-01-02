@@ -1,3 +1,6 @@
+> **Stage 1 of MedRecords.** The clinic API, September 2025: NestJS and MongoDB with auth, users, doctors, appointments, visits, prescriptions and medical files.
+> The finished app is [72tommy72/clinic-medical-records](https://github.com/72tommy72/clinic-medical-records): this API carried forward, with the patient app, the doctor workspace, the staff console and 25 more modules (billing, branches, insurance, diagnostics, reception).
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
